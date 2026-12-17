@@ -23,7 +23,7 @@ repository               : "PengruDENG1989/PengruDENG1989.github.io"
 #               Additional customization can be done by editing /_includes/author-profile.html
 author:
   # Biographic information
-  avatar           : "profile.jpg"
+  avatar           : "profile.png"
   name             : "Pengru Deng"
   pronouns         : # example: "she/her"  
   bio              : "Professor at Central South University"
